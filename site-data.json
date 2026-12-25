@@ -1,0 +1,44 @@
+{
+  "title": "广州大学计算机复试指导书（2027）",
+  "edition": "2027",
+  "generatedAt": "2026-12-25T18:58:36+00:00",
+  "fullPages": 265,
+  "previewPages": 5,
+  "previewBodyPages": 2,
+  "previewImages": [
+    {
+      "file": "assets/preview/page-01.webp",
+      "width": 910,
+      "height": 1287
+    },
+    {
+      "file": "assets/preview/toc-01-4b732cb43c80.webp",
+      "width": 910,
+      "height": 1287
+    },
+    {
+      "file": "assets/preview/toc-02-1129dfdbc566.webp",
+      "width": 910,
+      "height": 1287
+    },
+    {
+      "file": "assets/preview/page-04.webp",
+      "width": 910,
+      "height": 1287
+    },
+    {
+      "file": "assets/preview/page-05.webp",
+      "width": 910,
+      "height": 1287
+    }
+  ],
+  "encryptedFile": "book.enc",
+  "crypto": {
+    "cipher": "AES-256-GCM",
+    "kdf": "PBKDF2-HMAC-SHA256",
+    "iterations": 600000,
+    "keyBits": 256,
+    "salt": "oa+J2cVMb3v1SrgFk5MwOA==",
+    "iv": "HVYEcsMSVBPteN+M"
+  }
+}
